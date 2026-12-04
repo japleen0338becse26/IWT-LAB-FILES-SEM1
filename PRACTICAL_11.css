@@ -1,0 +1,18 @@
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+    font-family: Arial;
+}
+
+.info {
+    color: green;
+    text-decoration: underline;
+}
+
+#course {
+    background-color: lightyellow;
+}

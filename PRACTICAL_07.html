@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+        <label>Full Name:</label>
+        <input type="text" name="name"
+               required minlength="3" maxlength="30"
+               pattern="[A-Za-z ]+">
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password"
+               required minlength="8" maxlength="20">
+        <br><br>
+
+        <label>Age:</label>
+        <input type="number" name="age"
+               min="16" max="30" required>
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phone"
+               pattern="[0-9]{10}"
+               title="Enter exactly 10 digits"
+               required>
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender"
+               value="male" required> Male
+        <input type="radio" name="gender"
+               value="female"> Female
+        <input type="radio" name="gender"
+               value="other"> Other
+        <br><br>
+
+        <label>Hobbies:</label>
+        <input type="checkbox" name="hobby" value="reading"> Reading
+        <input type="checkbox" name="hobby" value="sports"> Sports
+        <input type="checkbox" name="hobby" value="music"> Music
+        <br><br>
+
+        <label>Course:</label>
+        <select name="course" required>
+            <option value="">Select Course</option>
+            <option value="cse ai">CSE</option>
+            <option value="cse ml">ECE</option>
+            <option value="cse">IT</option>
+        </select>
+        <br><br>
+
+        <label>Address:</label>
+        <textarea name="address" rows="4" cols="30"
+                  minlength="10" maxlength="200"
+                  required></textarea>
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob"
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+
+</body>
+</html>
